@@ -1,0 +1,39 @@
+# Node modules (heavy + useless for AI)
+node_modules/
+
+# Next.js build files
+.next/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment files (sensitive + unnecessary)
+.env*
+.env.local
+
+# System files
+.DS_Store
+
+# Git
+.git/
+.gitignore
+
+# Configs (optional, ignore if not needed)
+README.md
+AGENTS.md
+CLAUDE.md
+
+# Lock files
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Public static images (AI usually doesn't need these)
+public/images/
+
+# Types (optional, if not working with types)
+# lib/types.ts
+
+# Large JSON (optional if খুব বড় হয়)
+# data/products.json
